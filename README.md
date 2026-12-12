@@ -1,7 +1,5 @@
 # Tawan Chaidee
 
-Selected work across web, mobile, and information retrieval.
-
 ## Featured project
 
 ### [Spotify Top Explorer](https://github.com/tawan-chaidee/spotify-analyzer)
