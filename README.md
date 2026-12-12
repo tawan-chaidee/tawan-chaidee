@@ -1,22 +1,37 @@
 # Tawan Chaidee
 
-Projects completed during university and early self-directed learning.
+Selected work across web, mobile, and information retrieval.
 
-## Selected University Projects
+## Featured project
 
-| Project | Context | Focus |
-| --- | --- | --- |
-| [Manga IR System](https://github.com/tawan-chaidee/MangaIRSystem) | University information-retrieval project | Elasticsearch, data scraping, and full-text search |
-| [Kapao Queen](https://github.com/tawan-chaidee/Kapao-Queen-ReactApp) | Team coursework | React, Express, MySQL, and JWT authentication |
-| [GeoTask](https://github.com/tawan-chaidee/ITCS424-GeoTask) | Mobile-computing coursework | Flutter, Firebase, location selection, and weather |
-| [Image Steganography](https://github.com/tawan-chaidee/Image-Steganography) | University group project | Python, image processing, LSB encoding, and Fernet encryption |
-| [RiggedSpinWheel](https://github.com/tawan-chaidee/RiggedSpinWheel) | Early self-directed project | Real-time rooms with C# .NET, SignalR, and JavaScript |
-| [Simple XO](https://github.com/tawan-chaidee/Simple-XO-game) | Early front-end practice | Vanilla JavaScript, game-state logic, and CSS animation |
+### [Spotify Top Explorer](https://github.com/tawan-chaidee/spotify-analyzer)
+
+[![Spotify Top Explorer dashboard](https://raw.githubusercontent.com/tawan-chaidee/spotify-analyzer/main/docs/screenshots/dashboard-desktop.png)](https://spotify-analyzer.tawan-jhaidee.workers.dev/)
+
+**[Open the live app](https://spotify-analyzer.tawan-jhaidee.workers.dev/)**
+
+A Spotify listening dashboard with top tracks, artists, inferred album
+rankings, playlist browsing, CSV/JSON exports, and no-login share links.
+
+Built with Svelte 5, TypeScript, Tailwind CSS, Spotify Web API, OAuth PKCE, and
+Cloudflare Workers.
+
+## More projects
+
+| Project | Focus |
+| --- | --- |
+| [Manga IR System](https://github.com/tawan-chaidee/MangaIRSystem) | Elasticsearch, data scraping, and full-text search |
+| [Image Steganography](https://github.com/tawan-chaidee/Image-Steganography) | Python, image processing, LSB encoding, and Fernet encryption |
+| [Kapao Queen](https://github.com/tawan-chaidee/Kapao-Queen-ReactApp) | Collaborative food-ordering app with React, Express, MySQL, and JWT |
+| [GeoTask](https://github.com/tawan-chaidee/ITCS424-GeoTask) | Flutter app with Firebase authentication, location, and weather data |
+| [Simple XO](https://github.com/tawan-chaidee/Simple-XO-game) | Browser game built with vanilla JavaScript and CSS |
+| [Rigged Spin Wheel](https://github.com/tawan-chaidee/RiggedSpinWheel) | Shareable real-time spin wheel with C# .NET, SignalR, and JavaScript |
 
 ## Toolkit
 
-- **Languages:** JavaScript, TypeScript, Python, Dart, C#
-- **Web:** React, Node.js, Express
+- **Languages:** TypeScript, JavaScript, Python, Dart, C#
+- **Web:** Svelte, React, Vite, Tailwind CSS, Node.js, Express
 - **Mobile:** Flutter
 - **Data and search:** Elasticsearch, MySQL, Firebase
-- **Tools:** Git, Docker, Jupyter, GitHub Actions
+- **Platforms and tools:** Cloudflare Workers, GitHub Actions, Git, Docker,
+  Jupyter
