@@ -6,8 +6,6 @@ Selected work across web, mobile, and information retrieval.
 
 ### [Spotify Top Explorer](https://github.com/tawan-chaidee/spotify-analyzer)
 
-[![Spotify Top Explorer dashboard](https://raw.githubusercontent.com/tawan-chaidee/spotify-analyzer/main/docs/screenshots/dashboard-desktop.png)](https://spotify-analyzer.tawan-jhaidee.workers.dev/)
-
 **[Open the live app](https://spotify-analyzer.tawan-jhaidee.workers.dev/)**
 
 A Spotify listening dashboard with top tracks, artists, inferred album
