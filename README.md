@@ -12,6 +12,17 @@ rankings, playlist browsing, CSV/JSON exports, and no-login share links.
 Built with Svelte 5, TypeScript, Tailwind CSS, Spotify Web API, OAuth PKCE, and
 Cloudflare Workers.
 
+## Research project
+
+### [AsymBrainNet](https://github.com/tawan-chaidee/asymbrainnet)
+
+A senior-year research project exploring whether Transformer-based attention
+over axial and sagittal CT slices, combined with asymmetry-aware training, could
+improve 3D classification under small-data and limited-compute constraints.
+
+Built with PyTorch, EfficientNet-B0, Transformer encoders, and contrastive
+learning.
+
 ## More projects
 
 | Project | Focus |
