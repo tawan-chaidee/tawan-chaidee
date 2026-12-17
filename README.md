@@ -1,44 +1,39 @@
 # Tawan Chaidee
 
-## Featured project
+Full-stack Software Developer at **Agoda** in Bangkok. I build distributed backend services, web apps, and applied ML projects.
 
-### [Spotify Top Explorer](https://github.com/tawan-chaidee/spotify-analyzer)
+[LinkedIn](https://www.linkedin.com/in/tawan-chaidee-337810263) · [Email](mailto:tawan.jhaidee@gmail.com)
 
-**[Open the live app](https://spotify-analyzer.tawan-jhaidee.workers.dev/)**
+## Featured Project
 
-A Spotify listening dashboard with top tracks, artists, inferred album
-rankings, playlist browsing, CSV/JSON exports, and no-login share links.
+### [Spotify Analyzer](https://github.com/tawan-chaidee/spotify-analyzer) — [Live App](https://spotify-analyzer.tawan-jhaidee.workers.dev/)
 
-Built with Svelte 5, TypeScript, Tailwind CSS, Spotify Web API, OAuth PKCE, and
-Cloudflare Workers.
+A browser-only Spotify analytics dashboard with multi-period track, artist, and inferred album rankings, playlist search, CSV/JSON export, and stateless compressed share links.
 
-## Research project
+**Stack:** Svelte 5, TypeScript, Tailwind CSS, Spotify Web API (OAuth 2.0 PKCE), Cloudflare Workers, Vitest, Playwright
 
-### [AsymBrainNet](https://github.com/tawan-chaidee/asymbrainnet)
+## Research
 
-A senior-year research project exploring whether Transformer-based attention
-over axial and sagittal CT slices, combined with asymmetry-aware training, could
-improve 3D classification under small-data and limited-compute constraints.
+### [AsymBrainNet](https://github.com/tawan-chaidee/asymbrainnet) — [Write-up](https://github.com/tawan-chaidee/asymbrainnet)
 
-Built with PyTorch, EfficientNet-B0, Transformer encoders, and contrastive
-learning.
+Senior research project exploring symmetry-aware axial–sagittal 3D CT classification for brain herniation under small-data and limited-compute constraints. Outperformed the M3T (CVPR 2022) baseline on 5-fold CV (PR-AUC ~0.32 → 0.62, ROC-AUC ~0.70 → 0.90) with 2.7× fewer parameters and 28× less compute.
 
-## More projects
+**Stack:** PyTorch, Python, EfficientNet-B0, Transformer encoders, contrastive learning
+
+## More Projects
 
 | Project | Focus |
 | --- | --- |
-| [Manga IR System](https://github.com/tawan-chaidee/MangaIRSystem) | Elasticsearch, data scraping, and full-text search |
-| [Image Steganography](https://github.com/tawan-chaidee/Image-Steganography) | Python, image processing, LSB encoding, and Fernet encryption |
-| [Kapao Queen](https://github.com/tawan-chaidee/Kapao-Queen-ReactApp) | Collaborative food-ordering app with React, Express, MySQL, and JWT |
-| [GeoTask](https://github.com/tawan-chaidee/ITCS424-GeoTask) | Flutter app with Firebase authentication, location, and weather data |
-| [Simple XO](https://github.com/tawan-chaidee/Simple-XO-game) | Browser game built with vanilla JavaScript and CSS |
-| [Rigged Spin Wheel](https://github.com/tawan-chaidee/RiggedSpinWheel) | Shareable real-time spin wheel with C# .NET, SignalR, and JavaScript |
+| [Manga IR System](https://github.com/tawan-chaidee/MangaIRSystem) | Full-text manga search engine with Elasticsearch, scraped dataset, and TypeScript web app |
+| [Rigged Spin Wheel](https://github.com/tawan-chaidee/RiggedSpinWheel) | Real-time shareable spin wheel built with C# .NET, SignalR, and JavaScript |
+| [Image Steganography](https://github.com/tawan-chaidee/Image-Steganography) | LSB image steganography with Fernet-encrypted payloads in Python ([Colab](https://colab.research.google.com/github/tawan-chaidee/Image-Steganography/blob/main/image-steganography.ipynb)) |
+| [GeoTask](https://github.com/tawan-chaidee/ITCS424-GeoTask) | Flutter task organizer with Firebase Auth, geolocation, and live weather |
+| [Kapao Queen](https://github.com/tawan-chaidee/Kapao-Queen-ReactApp) | Collaborative food-ordering web app built with React, Express, MySQL, and JWT |
 
 ## Toolkit
 
-- **Languages:** TypeScript, JavaScript, Python, Dart, C#
-- **Web:** Svelte, React, Vite, Tailwind CSS, Node.js, Express
-- **Mobile:** Flutter
-- **Data and search:** Elasticsearch, MySQL, Firebase
-- **Platforms and tools:** Cloudflare Workers, GitHub Actions, Git, Docker,
-  Jupyter
+- **Languages:** Scala, C#, TypeScript, JavaScript, Python, SQL, Dart
+- **Backend & Infra:** Kafka, .NET, Node.js, REST, GraphQL, Protobuf, AWS (Lambda, S3), Cloudflare Workers
+- **Frontend & Mobile:** React, Svelte, Redux, Tailwind CSS, Flutter
+- **AI & ML:** PyTorch, LLM evaluation, MCP, Agent Skills
+- **Testing & DevOps:** Playwright, Jest, Vitest, Docker, GitHub Actions, GitLab CI, Grafana, Loki
