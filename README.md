@@ -6,11 +6,14 @@ Full-stack Software Developer at **Agoda** in Bangkok. I build distributed backe
 
 ## Featured Project
 
-### [Spotify Analyzer](https://github.com/tawan-chaidee/spotify-analyzer) — [Live App](https://spotify-analyzer.tawan-jhaidee.workers.dev/)
+### [Spotify Top Explorer & Curate](https://github.com/tawan-chaidee/spotify-analyzer) — [Live App](https://spotify-analyzer.tawan-jhaidee.workers.dev/)
 
-A browser-only Spotify analytics dashboard with multi-period track, artist, and inferred album rankings, playlist search, CSV/JSON export, and stateless compressed share links.
+Two Spotify apps sharing one TypeScript core:
 
-**Stack:** Svelte 5, TypeScript, Tailwind CSS, Spotify Web API (OAuth 2.0 PKCE), Cloudflare Workers, Vitest, Playwright
+- **Spotify Top Explorer:** Browser-only listening dashboard with multi-period track, artist, and inferred album rankings, playlist search, CSV/JSON export, and stateless compressed share links.
+- **Spotify Curate (Experimental):** Agent-first CLI and portable `SKILL.md` workflow that enriches lyrics, BPM, intensity, album labels, and artist context from external music APIs, then previews and safely applies minimal playlist reorder/edit operations with backups and undo.
+
+**Stack:** Svelte 5, TypeScript, Node.js 22+, Tailwind CSS, Spotify Web API (OAuth 2.0 PKCE), Cloudflare Workers, Vitest, Playwright
 
 ## Research
 
